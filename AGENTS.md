@@ -199,6 +199,7 @@ Setiap poster acara wajib memaparkan dengan jelas:
 - Nama acara.
 - Tarikh acara.
 - Lokasi acara, termasuk “Online” jika acara berlangsung secara dalam talian.
+- Jika acara berlangsung secara online dan platform tidak dinyatakan secara khusus, paparkan lokasi sebagai `Online Zoom`.
 
 ## Upload imej iklan
 
