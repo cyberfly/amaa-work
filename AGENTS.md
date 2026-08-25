@@ -40,14 +40,18 @@ Jika URL sama digunakan semula, ia tetap dianggap sebagai setup campaign baharu.
 5. Simpan semua copywriting iklan dalam satu fail `ad-copy.md`, termasuk CTA dan butiran setiap iklan.
 6. Paparkan keseluruhan Ads Copy terus dalam chat, disusun mengikut `Ad 1`, `Ad 2`, dan seterusnya. Jangan hanya berikan pautan atau minta pengguna membuka fail markdown.
 7. Beritahu pengguna bahawa Ads Copy boleh disemak dan diedit terus dalam chat. Selepas perubahan dipersetujui, kemas kini `ad-copy.md` sebagai sumber rasmi.
-8. Jangan generate poster, upload aset, atau setup Meta Ads pada fasa ini.
+8. Sebelum meminta kelulusan Ads Copy, tawarkan pengguna pilihan untuk upload sample poster atau imej rujukan bagi menentukan gaya visual campaign.
+9. Jika pengguna upload sample, gunakan gaya visualnya sebagai rujukan untuk poster campaign tersebut, termasuk komposisi, warna, tipografi, dan bahasa visual. Kekalkan kandungan, logo, CTA, dan butiran campaign mengikut arahan yang diluluskan.
+10. Jika pengguna tidak upload sample, gunakan gaya visual standard AMAA berdasarkan arahan dalam seksyen `Imej iklan`.
+11. Jangan generate poster, upload aset, atau setup Meta Ads pada fasa ini.
 
 ### Fasa 3: Semakan dan kelulusan pengguna
 
-1. Selepas `ad-copy.md` disediakan, paparkan Ads Copy penuh dan minta pengguna semak atau edit terus dalam chat.
+1. Selepas `ad-copy.md` disediakan, paparkan Ads Copy penuh, tawarkan upload sample poster sebagai rujukan gaya, dan minta pengguna semak atau edit terus dalam chat.
 2. Dalam mod biasa, tunggu arahan jelas seperti `teruskan`, `approve`, atau `setup sekarang` selepas pengguna selesai menyemak ad copy. Dalam `YOLO mode`, langkau pengesahan ini dan teruskan.
 3. Jika pengguna memberikan perubahan dalam chat, kemas kini `ad-copy.md` dan paparkan versi terkini untuk pengesahan.
-4. Dalam mod biasa, jangan generate poster, upload aset, atau setup Meta Ads sebelum kelulusan jelas diberikan. Dalam `YOLO mode`, tindakan ini boleh diteruskan tanpa pengesahan pertengahan.
+4. Jika sample poster diberikan, sahkan bahawa ia akan digunakan sebagai rujukan gaya visual sebelum generate poster.
+5. Dalam mod biasa, jangan generate poster, upload aset, atau setup Meta Ads sebelum kelulusan jelas diberikan. Dalam `YOLO mode`, tindakan ini boleh diteruskan tanpa pengesahan pertengahan.
 
 ### Fasa 4: Sediakan folder dan aset campaign
 
