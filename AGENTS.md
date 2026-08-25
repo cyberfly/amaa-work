@@ -13,28 +13,37 @@ Gunakan workflow ini setiap kali pengguna meminta AMAA menyediakan atau setup Me
 ### Fasa 1: Terima permintaan
 
 1. Kenal pasti URL landing page, nama campaign atau acara, dan hasil yang pengguna mahu.
-2. Balas dengan pengesahan bahawa workflow AMAA akan digunakan.
-3. Jika pengguna hanya meminta kajian atau copywriting, lakukan fasa yang diminta sahaja. Jangan terus generate aset atau setup Meta Ads.
+2. Semak sama ada URL tersebut pernah digunakan oleh campaign terdahulu.
+3. Jika URL sama pernah digunakan, tandakan permintaan ini sebagai campaign baharu dan gunakan folder baharu di bawah `campaigns/`.
+4. Balas dengan pengesahan bahawa workflow AMAA akan digunakan.
+5. Untuk permintaan `setup campaign`, teruskan ke fasa kajian dan sediakan ad copy. Jangan minta arahan `teruskan` sebelum ad copy diberikan kepada pengguna.
+6. Jika pengguna hanya meminta kajian atau copywriting, lakukan fasa yang diminta sahaja. Jangan generate aset atau setup Meta Ads.
+
+Jika URL sama digunakan semula, ia tetap dianggap sebagai setup campaign baharu. Jangan gunakan semula campaign ID, ad set, iklan, atau status campaign terdahulu.
 
 ### Fasa 2: Kajian dan cadangan iklan
 
 1. Kaji landing page dan maklumat produk atau acara.
-2. Sediakan cadangan strategi ringkas dan copywriting dalam Bahasa Melayu.
-3. Simpan hasil kajian dan cadangan dalam fail markdown campaign, termasuk CTA bagi setiap iklan.
-4. Jangan generate poster, upload aset, atau setup Meta Ads pada fasa ini.
+2. Cipta folder campaign baharu di bawah `campaigns/` untuk menyimpan dokumen campaign.
+3. Jika URL sama pernah digunakan, tetap cipta folder campaign baharu dan jangan guna folder lama.
+4. Sediakan cadangan strategi ringkas dan copywriting dalam Bahasa Melayu.
+5. Simpan semua copywriting iklan dalam satu fail `ad-copy.md`, termasuk CTA dan butiran setiap iklan.
+6. Paparkan keseluruhan Ads Copy terus dalam chat, disusun mengikut `Ad 1`, `Ad 2`, dan seterusnya. Jangan hanya berikan pautan atau minta pengguna membuka fail markdown.
+7. Beritahu pengguna bahawa Ads Copy boleh disemak dan diedit terus dalam chat. Selepas perubahan dipersetujui, kemas kini `ad-copy.md` sebagai sumber rasmi.
+8. Jangan generate poster, upload aset, atau setup Meta Ads pada fasa ini.
 
 ### Fasa 3: Semakan dan kelulusan pengguna
 
-1. Beritahu pengguna fail markdown yang boleh disemak atau diedit.
-2. Tunggu arahan jelas seperti `teruskan`, `approve`, atau `setup sekarang` sebelum bergerak ke fasa seterusnya.
-3. Jika pengguna belum memberi kelulusan, berhenti selepas fasa cadangan dan jangan membuat perubahan luaran.
+1. Selepas `ad-copy.md` disediakan, paparkan Ads Copy penuh dan minta pengguna semak atau edit terus dalam chat.
+2. Tunggu arahan jelas seperti `teruskan`, `approve`, atau `setup sekarang` selepas pengguna selesai menyemak ad copy.
+3. Jika pengguna memberikan perubahan dalam chat, kemas kini `ad-copy.md` dan paparkan versi terkini untuk pengesahan.
+4. Jangan generate poster, upload aset, atau setup Meta Ads sebelum kelulusan jelas diberikan.
 
 ### Fasa 4: Sediakan folder dan aset campaign
 
-1. Selepas kelulusan, cipta folder baharu khusus untuk campaign tersebut.
-2. Jika URL sama dengan campaign terdahulu, tetap cipta folder campaign baharu.
-3. Simpan brief, copywriting, pautan, poster, video, dan rekod upload dalam folder campaign itu sahaja.
-4. Generate aset berdasarkan copywriting yang telah diluluskan dan ikut semua arahan dalam seksyen `Imej iklan`.
+1. Gunakan folder campaign yang telah dicipta pada Fasa 2. Jika folder belum wujud, cipta folder baharu sebelum menghasilkan aset.
+2. Selepas kelulusan, simpan brief, copywriting, pautan, poster, video, dan rekod upload dalam folder campaign itu sahaja.
+3. Generate aset berdasarkan copywriting yang telah diluluskan dan ikut semua arahan dalam seksyen `Imej iklan`.
 
 ### Fasa 5: Upload dan sahkan aset
 
@@ -48,8 +57,10 @@ Gunakan workflow ini setiap kali pengguna meminta AMAA menyediakan atau setup Me
 1. Hanya selepas semua aset berjaya di-upload dan URL disahkan, gunakan Meta Ads MCP untuk setup campaign.
 2. Synchronize aset dari ChatGPT Site sebelum menggunakannya dalam iklan.
 3. Gunakan akaun iklan default `Fathur Business Ads Account`, kecuali pengguna memilih akaun lain.
-4. Ikut struktur campaign, ad set, bajet, targeting, copywriting, dan CTA yang ditetapkan dalam arahan projek ini.
-5. Selepas setup selesai, laporkan nama campaign, ad set, iklan, bajet, aset, dan status setup kepada pengguna.
+4. Cipta Meta campaign baharu walaupun URL atau acara yang sama pernah digunakan. Jangan edit, aktifkan semula, atau warisi campaign ID lama.
+5. Tarikh acara yang telah lepas, status tiket habis, atau status campaign lama tidak boleh menghalang setup baharu secara automatik. Hanya hentikan proses jika pengguna secara jelas meminta semakan atau pengesahan atas sebab tersebut.
+6. Ikut struktur campaign, ad set, bajet, targeting, copywriting, dan CTA yang ditetapkan dalam arahan projek ini.
+7. Selepas setup selesai, laporkan nama campaign, ad set, iklan, bajet, aset, dan status setup kepada pengguna.
 
 ## ChatGPT sites
 
@@ -65,9 +76,12 @@ Gunakan workflow ini setiap kali pengguna meminta AMAA menyediakan atau setup Me
 ## Folder kempen
 
 - Simpan semua fail dan aset setiap kempen dalam folder khusus kempen itu sendiri.
-- Sebelum membuat aset selepas kelulusan, cipta folder baharu khusus untuk setiap kempen dalam workspace.
+- Selepas URL diterima dan sebelum menyimpan brief atau `ad-copy.md`, cipta folder baharu khusus untuk setiap campaign dalam workspace.
+- Selepas kelulusan, gunakan folder campaign yang sama untuk menyimpan dan menghasilkan semua aset; jangan cipta folder kedua untuk campaign yang sama.
 - Gunakan nama folder yang jelas dan konsisten berdasarkan nama kempen atau acara.
 - Simpan maklumat produk/acara, pautan landing page, cadangan iklan, copy, dan gambar yang dijana dalam folder kempen tersebut.
+- Simpan semua ad copy dalam satu fail `ad-copy.md`; jangan pecahkan setiap iklan kepada fail markdown berasingan.
+- Susun `ad-copy.md` mengikut seksyen `Ad 1`, `Ad 2`, dan seterusnya supaya pengguna boleh mengedit semua iklan dengan mudah.
 - Jangan campurkan aset antara kempen.
 
 Contoh
@@ -78,12 +92,7 @@ campaigns/
     ├── campaign-brief.md
     ├── landing-page.md
     ├── meta-ads-proposal.md
-    ├── ad-copy/
-    │   ├── ad-01.md
-    │   ├── ad-02.md
-    │   ├── ad-03.md
-    │   ├── ad-04.md
-    │   └── ad-05.md
+    ├── ad-copy.md
     ├── assets/
     │   ├── poster-01.png
     │   ├── poster-02.png
@@ -93,7 +102,7 @@ campaigns/
     └── upload-urls.md
 ```
 
-- Jika campaign menggunakan URL yang sama dengan campaign terdahulu, cipta folder baharu.
+- Jika campaign menggunakan URL yang sama dengan campaign terdahulu, cipta folder `campaigns/` baharu dengan nama unik berdasarkan nama campaign, tarikh, edisi, atau nombor versi. Folder dan Meta campaign lama tidak boleh digunakan semula.
 - Jangan guna semula atau campurkan folder campaign lama; bezakan nama folder dengan tarikh, edisi, atau nombor versi.
 
 ## Struktur kempen
@@ -132,11 +141,35 @@ Dalam contoh ABO ini, setiap ad set mempunyai bajet RM5 sehari dan hanya satu ik
 
 ## Imej iklan
 
+- Semua gambar iklan dan poster mesti menggunakan nisbah 1:1 (square).
 - CTA mesti berwarna merah.
-- Jangan letak harga.
 - Gunakan gambar lelaki Melayu atau wanita Melayu.
 - Lelaki Melayu tidak boleh memakai songkok.
 - Gambar manusia mesti menjadi elemen pelengkap poster, bukan latar belakang utama. 
+- Jika produk, kursus, acara, atau kandungan campaign berkaitan dengan Claude, tambahkan logo rasmi Claude pada poster.
+- Jika produk, kursus, acara, atau kandungan campaign berkaitan dengan ChatGPT, tambahkan logo rasmi ChatGPT pada poster.
+- Jika campaign berkaitan dengan kedua-duanya, tambahkan kedua-dua logo rasmi Claude dan ChatGPT.
+- Gunakan logo rasmi yang jelas dan letakkan secara kemas tanpa mengubah bentuk, warna, atau nisbah logo.
+- Jangan tambah logo Claude atau ChatGPT jika campaign tidak mempunyai kaitan yang jelas dengan platform tersebut.
+- Setiap prompt untuk generate imej mesti mempunyai seksyen `DON'TS` yang menyenaraikan semua larangan visual campaign.
+- Minimum kandungan `DON'TS`: jangan gunakan songkok pada lelaki Melayu, jangan jadikan manusia sebagai latar belakang utama, dan jangan gunakan CTA selain warna merah.
+- Letakkan `DON'TS` dengan jelas di hujung prompt supaya arahan larangan mudah difahami oleh model imej.
+
+### Format prompt imej
+
+Gunakan format berikut untuk setiap prompt:
+
+```text
+PROMPT:
+[Penerangan visual square 1:1, komposisi, subjek, teks poster, tarikh, lokasi, CTA, dan logo rasmi yang diperlukan jika relevan]
+
+DON'TS:
+- Jangan pakaikan songkok kepada lelaki Melayu.
+- Jangan jadikan manusia sebagai latar belakang utama; manusia hanya elemen pelengkap poster.
+- Jangan gunakan CTA selain warna merah.
+- Jangan masukkan teks atau elemen yang tidak dinyatakan dalam arahan campaign.
+- Jangan tambah logo Claude atau ChatGPT jika produk atau campaign tidak berkaitan dengannya.
+```
 
 ### Poster acara
 
