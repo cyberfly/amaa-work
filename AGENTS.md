@@ -58,7 +58,7 @@ Jika URL sama digunakan semula, ia tetap dianggap sebagai setup campaign baharu.
 ### Fasa 5: Upload dan sahkan aset
 
 1. Pastikan satu public ChatGPT Site sahaja digunakan bagi setiap akaun ChatGPT. Cipta site jika belum wujud; jika sudah ada, gunakan semula.
-2. Upload aset yang telah diluluskan ke site tersebut. Upload secara selari jika praktikal.
+2. Upload aset yang telah diluluskan terus ke ChatGPT Site menggunakan direct upload capability, API, connector, atau tool yang tersedia. Upload secara selari jika praktikal.
 3. Simpan direct URL setiap aset dalam `upload-urls.md` folder campaign yang berkaitan.
 4. Sahkan setiap URL boleh diakses dan setiap aset sepadan dengan iklan yang betul.
 
@@ -81,6 +81,8 @@ Jika URL sama digunakan semula, ia tetap dianggap sebagai setup campaign baharu.
 - Susun aset dalam site mengikut folder atau nama campaign supaya aset campaign tidak bercampur.
 - Gunakan nama site yang jelas dan konsisten, contohnya `AMAA - Ad Assets`.
 - Selepas poster atau video diluluskan, upload semua aset ke site tersebut dan simpan URL terus setiap aset dalam `upload-urls.md` folder campaign masing-masing.
+- Gunakan direct upload ke ChatGPT Site melalui tool, API, atau connector yang tersedia. Jangan upload menggunakan UI atau browser secara manual.
+- Jika direct upload capability tidak tersedia, jangan buat fallback kepada UI secara senyap; laporkan halangan kepada pengguna.
 - Selepas upload, semak bahawa setiap URL boleh diakses dan aset sepadan dengan nama fail serta iklan yang ditetapkan.
 - Hanya selepas semua aset berjaya di-upload dan URL disahkan, teruskan proses setup Meta Ads melalui Meta Ads MCP.
 
@@ -192,6 +194,8 @@ Setiap poster acara wajib memaparkan dengan jelas:
 
 ## Upload imej iklan
 
+- Upload imej terus ke ChatGPT Site menggunakan direct upload capability.
+- Jangan gunakan UI atau browser untuk memuat naik imej apabila direct upload capability tersedia.
 - Apabila memuat naik berbilang imej, muat naik secara selari jika praktikal, kemudian pulangkan URL terus.
 
 ## Setup Meta Ads
