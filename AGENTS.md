@@ -54,14 +54,20 @@ Jika URL sama digunakan semula, ia tetap dianggap sebagai setup campaign baharu.
 1. Gunakan folder campaign yang telah dicipta pada Fasa 2. Jika folder belum wujud, cipta folder baharu sebelum menghasilkan aset.
 2. Selepas kelulusan, simpan brief, copywriting, pautan, poster, video, dan rekod upload dalam folder campaign itu sahaja.
 3. Generate aset berdasarkan copywriting yang telah diluluskan dan ikut semua arahan dalam seksyen `Imej iklan`.
+4. Dalam mod biasa, selepas semua imej dijana, paparkan imej kepada pengguna dengan label yang jelas seperti `Ad 1`, `Ad 2`, dan seterusnya.
+5. Minta pengguna sama ada menyenaraikan imej yang perlu dibaiki atau mengesahkan semua imej sudah diluluskan.
+6. Jika pengguna memilih imej tertentu untuk dibaiki, jana semula imej tersebut sahaja dan paparkan versi baharu untuk semakan. Ulangi sehingga pengguna mengesahkan semua imej.
+7. Jangan upload sebarang imej sebelum pengguna mengesahkan semua imej, kecuali `YOLO mode` aktif.
+8. Dalam `YOLO mode`, langkau semakan imej dan teruskan ke proses upload selepas aset dijana.
 
 ### Fasa 5: Upload dan sahkan aset
 
 1. Pastikan satu public ChatGPT Site sahaja digunakan bagi setiap akaun ChatGPT. Cipta site jika belum wujud; jika sudah ada, gunakan semula.
-2. Upload aset yang telah diluluskan terus ke ChatGPT Site menggunakan direct upload capability, API, connector, atau tool yang tersedia. Upload secara selari jika praktikal.
-3. Jika ChatGPT Site tidak tersedia atau tidak dapat diakses, gunakan Litterbox sebagai fallback upload dengan lifetime `1 hour` sahaja.
-4. Simpan direct URL setiap aset dalam `upload-urls.md` folder campaign yang berkaitan dan nyatakan hosting yang digunakan (`ChatGPT Site` atau `Litterbox`).
-5. Sahkan setiap URL boleh diakses, belum tamat tempoh, dan setiap aset sepadan dengan iklan yang betul.
+2. Dalam mod biasa, teruskan upload hanya selepas semua imej mendapat pengesahan pengguna. Dalam `YOLO mode`, teruskan tanpa menunggu pengesahan imej.
+3. Upload aset yang telah diluluskan terus ke ChatGPT Site menggunakan direct upload capability, API, connector, atau tool yang tersedia. Upload secara selari jika praktikal.
+4. Jika ChatGPT Site tidak tersedia atau tidak dapat diakses, gunakan Litterbox sebagai fallback upload dengan lifetime `1 hour` sahaja.
+5. Simpan direct URL setiap aset dalam `upload-urls.md` folder campaign yang berkaitan dan nyatakan hosting yang digunakan (`ChatGPT Site` atau `Litterbox`).
+6. Sahkan setiap URL boleh diakses, belum tamat tempoh, dan setiap aset sepadan dengan iklan yang betul.
 
 ### Fasa 6: Setup Meta Ads
 
