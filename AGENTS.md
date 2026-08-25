@@ -10,13 +10,23 @@
 
 Gunakan workflow ini setiap kali pengguna meminta AMAA menyediakan atau setup Meta Ads campaign menggunakan URL landing page.
 
+### YOLO mode
+
+- Aktifkan `YOLO mode` hanya apabila pengguna menyebut `YOLO` dengan jelas dalam prompt.
+- Dalam `YOLO mode`, jangan tunggu pengesahan pengguna untuk menyediakan folder, kajian, `ad-copy.md`, poster, upload aset ke ChatGPT Site, atau menyediakan Meta campaign sebagai draft.
+- Tetap ikut semua struktur campaign, bajet, targeting, keperluan copywriting, dan arahan visual dalam dokumen ini.
+- Paparkan hasil dan rekodkan semua perubahan walaupun pengesahan pertengahan dilangkau.
+- Sebelum Meta Ads diterbitkan, diaktifkan, atau mula berjalan secara online, wajib minta pengesahan akhir pengguna.
+- Jika Meta Ads MCP tidak menyokong draft dan tindakan setup akan terus mengaktifkan atau menerbitkan iklan, berhenti dan minta pengesahan sebelum memanggil tool tersebut.
+- `YOLO mode` tidak bermaksud mengabaikan polisi platform, keselamatan, atau arahan khusus pengguna.
+
 ### Fasa 1: Terima permintaan
 
 1. Kenal pasti URL landing page, nama campaign atau acara, dan hasil yang pengguna mahu.
 2. Semak sama ada URL tersebut pernah digunakan oleh campaign terdahulu.
 3. Jika URL sama pernah digunakan, tandakan permintaan ini sebagai campaign baharu dan gunakan folder baharu di bawah `campaigns/`.
 4. Balas dengan pengesahan bahawa workflow AMAA akan digunakan.
-5. Untuk permintaan `setup campaign`, teruskan ke fasa kajian dan sediakan ad copy. Jangan minta arahan `teruskan` sebelum ad copy diberikan kepada pengguna.
+5. Untuk permintaan `setup campaign`, teruskan ke fasa kajian dan sediakan ad copy. Dalam mod biasa, jangan minta arahan `teruskan` sebelum ad copy diberikan kepada pengguna. Dalam `YOLO mode`, teruskan tanpa menunggu pengesahan pertengahan.
 6. Jika pengguna hanya meminta kajian atau copywriting, lakukan fasa yang diminta sahaja. Jangan generate aset atau setup Meta Ads.
 
 Jika URL sama digunakan semula, ia tetap dianggap sebagai setup campaign baharu. Jangan gunakan semula campaign ID, ad set, iklan, atau status campaign terdahulu.
@@ -35,9 +45,9 @@ Jika URL sama digunakan semula, ia tetap dianggap sebagai setup campaign baharu.
 ### Fasa 3: Semakan dan kelulusan pengguna
 
 1. Selepas `ad-copy.md` disediakan, paparkan Ads Copy penuh dan minta pengguna semak atau edit terus dalam chat.
-2. Tunggu arahan jelas seperti `teruskan`, `approve`, atau `setup sekarang` selepas pengguna selesai menyemak ad copy.
+2. Dalam mod biasa, tunggu arahan jelas seperti `teruskan`, `approve`, atau `setup sekarang` selepas pengguna selesai menyemak ad copy. Dalam `YOLO mode`, langkau pengesahan ini dan teruskan.
 3. Jika pengguna memberikan perubahan dalam chat, kemas kini `ad-copy.md` dan paparkan versi terkini untuk pengesahan.
-4. Jangan generate poster, upload aset, atau setup Meta Ads sebelum kelulusan jelas diberikan.
+4. Dalam mod biasa, jangan generate poster, upload aset, atau setup Meta Ads sebelum kelulusan jelas diberikan. Dalam `YOLO mode`, tindakan ini boleh diteruskan tanpa pengesahan pertengahan.
 
 ### Fasa 4: Sediakan folder dan aset campaign
 
@@ -60,7 +70,8 @@ Jika URL sama digunakan semula, ia tetap dianggap sebagai setup campaign baharu.
 4. Cipta Meta campaign baharu walaupun URL atau acara yang sama pernah digunakan. Jangan edit, aktifkan semula, atau warisi campaign ID lama.
 5. Tarikh acara yang telah lepas, status tiket habis, atau status campaign lama tidak boleh menghalang setup baharu secara automatik. Hanya hentikan proses jika pengguna secara jelas meminta semakan atau pengesahan atas sebab tersebut.
 6. Ikut struktur campaign, ad set, bajet, targeting, copywriting, dan CTA yang ditetapkan dalam arahan projek ini.
-7. Selepas setup selesai, laporkan nama campaign, ad set, iklan, bajet, aset, dan status setup kepada pengguna.
+7. Sebelum menerbitkan, mengaktifkan, atau memulakan delivery Meta Ads secara online, minta pengesahan akhir pengguna walaupun `YOLO mode` aktif.
+8. Selepas setup selesai atau draft disediakan, laporkan nama campaign, ad set, iklan, bajet, aset, dan status setup kepada pengguna.
 
 ## ChatGPT sites
 
